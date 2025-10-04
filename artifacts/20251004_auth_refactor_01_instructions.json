@@ -1,0 +1,29 @@
+{
+  "run_id": "20251004-auth-refactor-01",
+  "schema_version": "1.0",
+  "author": {
+    "role": "BRANCH",
+    "id": "agent:codegen"
+  },
+  "steps": [
+    {
+      "id": "S1",
+      "action": "Extract TokenVerifier class; expose verify(token) -> Claims | Error."
+    },
+    {
+      "id": "S2",
+      "action": "Update imports; format; fix warnings."
+    },
+    {
+      "id": "S3",
+      "action": "Add unit tests for expiry and invalid signature cases."
+    }
+  ],
+  "constraints": {
+    "allow_paths": ["auth/**", "tests/auth/**"],
+    "deny_paths": [".github/**", "schemas/**"],
+    "max_lines_changed": 120,
+    "allow_new_deps": false,
+    "allow_network": false
+  }
+}
