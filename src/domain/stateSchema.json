@@ -1,0 +1,13 @@
+﻿{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "StateSchema",
+  "version": "1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "stateId": { "type": "string" },
+    "red": { "type": "boolean" },
+    "todos": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["stateId", "red", "todos"]
+}
